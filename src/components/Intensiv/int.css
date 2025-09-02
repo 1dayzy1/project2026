@@ -1,0 +1,94 @@
+
+.bigText{
+    text-align: center;
+    margin-top: 167px;
+    color: #3B82F6;
+    font-size: 50px;
+    font-weight: bold;
+
+}
+
+
+.container-card{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 46px;
+    margin-bottom: 46px;
+
+
+}
+
+.card{
+    width: 341px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 30px;
+    text-align: center;
+    background-color: hsl(220, 14%, 96%);
+    display: flex;
+}
+
+
+.icon{
+    position: relative;
+    right: 40px;
+    bottom: 20px;
+}
+
+
+.description{
+    font-size: 20px;
+    font-weight: 600;
+    margin-left: 50px;
+}
+
+
+.req{
+    display: flex;
+    align-items: center;
+
+}
+
+.textInfo{
+    margin-left: 160px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4C3D74;
+
+}
+
+.btn1{
+    width: 245px;
+    height: 60px;
+    background-color: #3B82F6;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    margin-right: 40px;
+    transition: 300ms;
+    cursor: pointer;
+    margin-left: 97px;
+}
+
+
+.btn1:hover{
+    background-color: #2f6ac9;
+}
+
+
+#int{
+    padding-bottom: 182px;
+}
+
+
+.greyText{
+    color: #1e2b43;
+    font-weight: bold;
+
+}
